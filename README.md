@@ -205,6 +205,8 @@ Feel free to contribute! Happy to receive PRs.
 [http://ethanhs.me/blog/typycal.html](http://ethanhs.me/blog/typycal.html)
 * dependenpy - Scan your code to build a dependency matrix for a set of Python packages,
   than you can use for further analysis: [https://github.com/pawamoy/dependenpy](https://github.com/pawamoy/dependenpy)
+* Lenscheck - Semantic review of Django, Flask and FastAPI changes: new endpoints, login checks, DB writes and outside calls in a diff, no LLM:
+[https://github.com/AnkushSinghGandhi/lenscheck-semantic-reviewer](https://github.com/AnkushSinghGandhi/lenscheck-semantic-reviewer)
 
 ## Inactive projects
 * From any section above:
